@@ -14,6 +14,22 @@ motors and a touch pad on a hat, connected over USB to a laptop that does the he
 HackPrinceton 2026, **Healthcare** track. Built in 36 hours by Shravan (software and integration), Sophanit (vision
 and speech) and Jason (hardware and firmware), with a team of AI agents on Band working alongside us.
 
+## Demo
+
+[![PulsePath demo video](https://img.youtube.com/vi/IVYlmPU10HQ/hqdefault.jpg)](https://youtu.be/IVYlmPU10HQ)
+
+[Demo video](https://youtu.be/IVYlmPU10HQ) · [Devpost write-up and photos](https://devpost.com/software/thinkingcap-7ut3nj)
+
+## Results
+
+Limited prototype tests from the hackathon weekend, not a user study.
+
+| What was measured | Result | Conditions |
+|---|---|---|
+| Sound direction | 15 of 16 correct | Two worn-band rounds with a recorded speech clip |
+| Object side (left/right) | 87.3% → 93.3% | Four recorded clips, before and after tracker tuning (`tools/eval_find.py`) |
+| Idle CPU with vision on | 96% → 15% of one core | One laptop, after vision stopped starving the name listener (commit `6334d9d`) |
+
 ## How it works
 
 ```
